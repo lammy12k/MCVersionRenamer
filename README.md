@@ -1,49 +1,72 @@
 # MCVersionRenamer
-MCVersionRenamer (MCVR) is a powerful tool that lets you effortlessly rename your Minecraft version to anything you like! Beyond customization, MCVR enhances your vanilla Minecraft performance by approximately 16%. It also integrates seamlessly with BetterF3, Clean F3, and FancyMenu, as well as optimizes their performance by around 5% for an even SMOOTHER gameplay experience.
+
+**MCVersionRenamer (MCVR)** is a lightweight yet powerful Minecraft mod that allows you to customize your Minecraft version information with ease. Rename your Minecraft version, customize its displayed title, and modify the version information shown on the F3 debug screen.
+
+Beyond customization, MCVR introduces performance optimizations that improve vanilla Minecraft performance by up to approximately **11%**, with additional optimizations of up to **5%** when using supported integrations.
+
+MCVR also provides compatibility and integration with popular mods such as BetterF3, CleanF3, FancyMenu, and ModMenu, making it a great addition to your modded Minecraft experience.
 
 ## Features
-- Version Management: Easily rename your Minecraft Version, Title, and F3 version!
-- Compatibility Support: Supports and integrates with some mods including: ModMenu; BetterF3; Clean F3
-- User-Friendly Interface: Navigate through the tool with ease, thanks to its intuitive design! (Possible with YetAnotherConfigLib and LibGui)
-- Optimizations: MCVersionRenamer provides optimizations up to 11% in the vanilla game! Up to 5% more with the hooks including BetterF3, Clean F3, and FancyMenu!
+
+- **Version Customization:** Easily rename your Minecraft version, customize its displayed title, and change the version information shown on the F3 debug screen.
+- **Mod Compatibility:** Supports integrations with popular mods, including ModMenu, BetterF3, CleanF3, and FancyMenu.
+- **User-Friendly Configuration:** Configure MCVR through an intuitive interface powered by YetAnotherConfigLib and LibGui.
+- **Performance Optimizations:** Improve vanilla Minecraft performance by up to approximately 11%, with additional optimizations of up to 5% through supported mod integrations.
+
 ## Installation
-- Download: Visit the Releases section of the repository to download the latest version.
-- Setup: Put the `mcversionrenamer-<latest-release-version>.jar` into your `mods` folder of your Fabric installation.
-- Run Minecraft: Pretty simple, just run Minecraft.
 
-## Usage
-If you require any help, please visit the [Wiki](https://github.com/KyfStore11k/MCVersionRenamer/wiki)!
+Getting started with MCVersionRenamer is simple!
 
-## (IMPORTANT!)
-MCVersionRenamer requires a few dependencies to work (some dependencies may be shaded later once I get around to that):
-- Fabric API: https://modrinth.com/mod/fabric-api
-- MCVersionRenamer: https://github.com/KyfStore11k/MCVersionRenamer/releases (PS: This is the mod your viewing right now!)
+1. **Download:** Head over to the [Releases](https://github.com/KyfStore11k/MCVersionRenamer/releases) page and download the latest version of MCVersionRenamer.
+2. **Install:** Place the downloaded `mcversionrenamer-<latest-release-version>.jar` file into your Minecraft Fabric installation's `mods` folder.
+3. **Dependencies:** Make sure you have the required dependencies installed (see below).
+4. **Launch:** Start Minecraft using your Fabric installation, and you're ready to go!
 
-MCVersionRenamer also recommends a few dependencies:
-- FancyMenu: https://modrinth.com/mod/fancymenu (HIGHLY NOT RECOMMENDED BUT COMPATIBLE! PLEASE VIEW THE EXTERNAL MOD NOTES FOR MORE DETAILS!)
-- BetterF3: https://modrinth.com/mod/betterf3
-- CleanF3: https://modrinth.com/mod/clean-f3
-- ModMenu: https://modrinth.com/mod/modmenu
-- ModMenu Badges Lib: https://modrinth.com/mod/modmenu-badges-lib
+## Dependencies
 
-**If you encounter any errors, please make an issue immediately and I will fix it as fast as possible.**
+MCVersionRenamer requires the following dependencies:
 
-## External Mod Notes
+- [Fabric API](https://modrinth.com/mod/fabric-api)
 
-### FancyMenu:
+You can download MCVersionRenamer itself from the [GitHub Releases](https://github.com/KyfStore11k/MCVersionRenamer/releases) page.
 
-FancyMenu (as of now) is currently in development and ***HIGHLY*** recommended ***NOT*** to be used with MCVR! There are many bugs and lots of things I will have to fix in the future!
-Even though MCVR is compatible with FancyMenu it is not completely implemented! USE AT YOUR OWN RISK!
+### Recommended Mods
 
-## Working On (*Not Implemented*)
-- A complete FancyMenu hook for MCVersionRenamer!
-- Bug Hunting & Fixing!
-- More optimizations!
+The following mods are recommended for additional functionality and compatibility:
+
+- [BetterF3](https://modrinth.com/mod/betterf3)
+- [CleanF3](https://modrinth.com/mod/clean-f3)
+- [FancyMenu](https://modrinth.com/mod/fancymenu)
+- [ModMenu](https://modrinth.com/mod/modmenu)
+- [ModMenu Badges Lib](https://modrinth.com/mod/modmenu-badges-lib)
+
+## Usage & Documentation
+
+Need help configuring or using MCVersionRenamer?
+
+Check out the **[Official Wiki](https://github.com/KyfStore11k/MCVersionRenamer/wiki)** for documentation, guides, and additional information.
+
+## Development Roadmap
+
+Here's what is currently being worked on:
+
+- Further improvements to FancyMenu integration.
+- Bug hunting and stability improvements.
+- Additional performance optimizations.
+- Potential new integrations and features.
+
+## Bug Reports & Support
+
+Encountered a bug or unexpected behavior?
+
+Please report it through the [GitHub Issues](https://github.com/KyfStore11k/MCVersionRenamer/issues) page. Bug reports and feedback are always appreciated and help make MCVersionRenamer better for everyone!
 
 ## License
-This project is licensed under the MIT License. See the LICENSE file for more details.
+
+MCVersionRenamer is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more information.
 
 ## Acknowledgments
-Special thanks to the Minecraft modding community for their continuous support and contributions.
 
-For more information and updates, visit the [GitHub](https://github.com/KyfStore11k/MCVersionRenamer) repository.
+A special thanks to the Minecraft modding community for its continued support, contributions, and inspiration.
+
+For the latest updates, releases, and development progress, visit the **[MCVersionRenamer GitHub Repository](https://github.com/KyfStore11k/MCVersionRenamer)**.
