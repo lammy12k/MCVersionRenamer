@@ -35,6 +35,16 @@ v1.21.5/run
 v1.21.11/run
 v26.1.2/run
 v26.2/run
+v26.3/run
+v26.4/run
+
+v1.21.4/build
+v1.21.5/build
+v1.21.11/build
+v26.1.2/build
+v26.2/build
+v26.3/build
+v26.4/build
 
 # java
 
